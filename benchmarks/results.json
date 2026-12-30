@@ -1,0 +1,3429 @@
+{
+  "at": "2026-12-30T07:23:22Z",
+  "fingerprint": "780ed402f17dbba4f53c90a16df3deed4aa206a509f35c5f2686e869f55ec3b5",
+  "text": {
+    "k": 10,
+    "count": 2048,
+    "modes": {
+      "exact": {
+        "precision": 0.6291666666666667,
+        "recall": 0.09830729166666671,
+        "mrr": 0.6867187499999998,
+        "ndcg": 0.6362546428525527
+      },
+      "hybrid": {
+        "precision": 0.6270833333333332,
+        "recall": 0.09798177083333338,
+        "mrr": 0.691145833333333,
+        "ndcg": 0.6370517095760573
+      },
+      "keyword": {
+        "precision": 0.6187499999999998,
+        "recall": 0.09667968750000007,
+        "mrr": 0.6924479166666663,
+        "ndcg": 0.6267787069800326
+      }
+    },
+    "cases": [
+      {
+        "query": "cannot log in after changing my password",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "account blocked after repeated attempts",
+        "modes": {
+          "exact": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8512360941594275
+          },
+          "hybrid": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.6399441431116328
+          },
+          "keyword": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 1,
+            "ndcg": 0.39327839964630634
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 1,
+          "2": 0.8,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "restore access without a laptop reset",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "clear documents waiting for printing",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 1,
+          "2": 0.5,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "office machine stopped producing copies",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.2,
+          "16": 0.5,
+          "2": 0.4,
+          "32": 0.8,
+          "4": 0.4,
+          "64": 1,
+          "8": 0.4
+        }
+      },
+      {
+        "query": "queue blocked on the finance printer",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "second screen goes dark",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "external display not detected",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "dock powers laptop but no video",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "free up space on my computer",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "disk almost full after update",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.6,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "local files exceed storage quota",
+        "modes": {
+          "exact": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9148568823583791
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 0.9,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "pipeline fails to compile after upgrade",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "resolve package conflict in build",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "cache error on continuous integration worker",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.8006937664098821
+          },
+          "keyword": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8364586133797037
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "random failures in automated checks",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 0.8,
+          "2": 0.2,
+          "32": 0.8,
+          "4": 0.5,
+          "64": 1,
+          "8": 0.8
+        }
+      },
+      {
+        "query": "unit tests pass only when run alone",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 0.8,
+          "2": 0.4,
+          "32": 0.8,
+          "4": 0.4,
+          "64": 1,
+          "8": 0.5
+        }
+      },
+      {
+        "query": "timeout during suite but build succeeds",
+        "modes": {
+          "exact": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 0.5,
+            "ndcg": 0.4131279133289227
+          },
+          "hybrid": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7753366239771086
+          },
+          "keyword": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.92663607790064
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 1,
+          "2": 0.8,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "revert faulty deployment",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "new version broke live service",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8486026589039901
+          },
+          "keyword": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.7827392871477703
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "cancel canary after error spike",
+        "modes": {
+          "exact": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.16666666666666666,
+            "ndcg": 0.07839826897867534
+          },
+          "hybrid": {
+            "precision": 0.2,
+            "recall": 0.03125,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.18844415212771543
+          },
+          "keyword": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 0.5,
+            "ndcg": 0.47674870152787446
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.6,
+          "16": 1,
+          "2": 0.7,
+          "32": 1,
+          "4": 0.9,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "application uses more memory over time",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "long pauses from garbage collector",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "heap exhausted after traffic increase",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9337457765456111
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.513528549750033
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "add workers during peak demand",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.1,
+            "ndcg": 0.06362078819895173
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 0.8,
+          "2": 0.5,
+          "32": 1,
+          "4": 0.7,
+          "64": 1,
+          "8": 0.8
+        }
+      },
+      {
+        "query": "scale pods when CPU is high",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 0.25,
+            "ndcg": 0.23047380976071713
+          },
+          "keyword": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8701249883466594
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.2,
+          "16": 1,
+          "2": 0.2,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "container capacity after traffic spike",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7702043899253147
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.4283650469300963
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "cannot read objects in cloud storage",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8482378089219648
+          },
+          "keyword": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.16666666666666666,
+            "ndcg": 0.07839826897867534
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "access denied for uploaded files",
+        "modes": {
+          "exact": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.92663607790064
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 1,
+          "2": 0.9,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "archive bucket role permission error",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "cut monthly server expenses",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.1,
+            "ndcg": 0.06362078819895173
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.2,
+          "16": 0.4,
+          "2": 0.2,
+          "32": 0.8,
+          "4": 0.3,
+          "64": 1,
+          "8": 0.4
+        }
+      },
+      {
+        "query": "why did hosting charges rise",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "budget alert for idle cloud resources",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "move workload to another region",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "recover service during zone failure",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9363792118010483
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.2,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "traffic switch when primary location goes offline",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "speed up slow database queries",
+        "modes": {
+          "exact": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9363792118010483
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 1,
+          "2": 0.7,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "SQL performance after table growth",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.6,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "index scan causing long response times",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "two updates block each other",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 0.8,
+          "2": 0.3,
+          "32": 0.9,
+          "4": 0.4,
+          "64": 1,
+          "8": 0.6
+        }
+      },
+      {
+        "query": "database cannot write locked rows",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "transaction timeout despite low CPU",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.5423640154200349
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "recover lost database records",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 1,
+          "2": 0.1,
+          "32": 1,
+          "4": 0.6,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "nightly backup did not finish",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "validate snapshots before release",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "database refuses new sessions",
+        "modes": {
+          "exact": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7280855459907166
+          },
+          "hybrid": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 0.5,
+            "ndcg": 0.44006674047819433
+          },
+          "keyword": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 0.125,
+            "ndcg": 0.19930623359011804
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 0.7,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "SQL client waiting for a connection",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.6,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "pool limit reached after deployment",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8669479898642711
+          },
+          "keyword": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 1,
+            "ndcg": 0.514186364257749
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "website name cannot resolve",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "host lookup returns old address",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8701249883466594
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "DNS cache problem after migration",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "work network drops from home",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "remote connection keeps breaking",
+        "modes": {
+          "exact": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.629364481458583
+          },
+          "hybrid": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8200685179888284
+          },
+          "keyword": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9363792118010483
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 0.9,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "gateway timeout on private tunnel",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.7,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "poor internet in meeting room",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 0.8,
+          "2": 0.2,
+          "32": 0.8,
+          "4": 0.5,
+          "64": 1,
+          "8": 0.8
+        }
+      },
+      {
+        "query": "wireless devices frequently disconnect",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 0.5,
+            "ndcg": 0.3471357245055707
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "signal drops near the office printer",
+        "modes": {
+          "exact": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7967610662472993
+          },
+          "hybrid": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7600791051976192
+          },
+          "keyword": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 0.25,
+            "ndcg": 0.4673791184803735
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.7,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "why are packets disappearing",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "video call delay on wired connection",
+        "modes": {
+          "exact": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.1,
+            "ndcg": 0.06362078819895173
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.7,
+          "16": 1,
+          "2": 0.8,
+          "32": 1,
+          "4": 0.9,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "high ping and jitter during transfers",
+        "modes": {
+          "exact": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9363792118010483
+          },
+          "hybrid": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9216017310213247
+          },
+          "keyword": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.92663607790064
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 0.9,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "same supplier charged us twice",
+        "modes": {
+          "exact": {
+            "precision": 0.2,
+            "recall": 0.03125,
+            "mrr": 1,
+            "ndcg": 0.314880130667631
+          },
+          "hybrid": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 1,
+            "ndcg": 0.4537425745411855
+          },
+          "keyword": {
+            "precision": 0.8999999999999999,
+            "recall": 0.140625,
+            "mrr": 1,
+            "ndcg": 0.9363792118010483
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.2,
+          "16": 0.5,
+          "2": 0.2,
+          "32": 1,
+          "4": 0.3,
+          "64": 1,
+          "8": 0.4
+        }
+      },
+      {
+        "query": "two bills for one purchase",
+        "modes": {
+          "exact": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.125,
+            "ndcg": 0.06943122193677727
+          },
+          "hybrid": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 0.25,
+            "ndcg": 0.29409459795966886
+          },
+          "keyword": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 0.5,
+            "ndcg": 0.4701017400374073
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.7,
+          "16": 1,
+          "2": 0.9,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "prevent duplicate payment before bank transfer",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "repay employee for hotel stay",
+        "modes": {
+          "exact": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.1,
+            "ndcg": 0.06362078819895173
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 0.9,
+          "2": 0.1,
+          "32": 1,
+          "4": 0.3,
+          "64": 1,
+          "8": 0.4
+        }
+      },
+      {
+        "query": "receipt missing from claim",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "approval needed for travel costs",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.6,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "statement total differs from books",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "balance the cash ledger",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "bank transfer not matched at month end",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8048109992093391
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "employee paid too little",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "fix wages for extra hours",
+        "modes": {
+          "exact": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 1,
+            "ndcg": 0.4440973278132557
+          },
+          "hybrid": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.5637884576902256
+          },
+          "keyword": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7859162856301584
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.3,
+          "16": 0.9,
+          "2": 0.5,
+          "32": 1,
+          "4": 0.6,
+          "64": 1,
+          "8": 0.6
+        }
+      },
+      {
+        "query": "salary deduction error on last statement",
+        "modes": {
+          "exact": {
+            "precision": 0.2,
+            "recall": 0.03125,
+            "mrr": 1,
+            "ndcg": 0.29345568839744024
+          },
+          "hybrid": {
+            "precision": 0.2,
+            "recall": 0.03125,
+            "mrr": 1,
+            "ndcg": 0.2837125544970319
+          },
+          "keyword": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 1,
+            "ndcg": 0.4152807670887413
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.4,
+          "16": 1,
+          "2": 0.5,
+          "32": 1,
+          "4": 0.7,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "where is my overdue order",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "package has not arrived",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 1,
+          "2": 0.7,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "tracking stopped after warehouse dispatch",
+        "modes": {
+          "exact": {
+            "precision": 0.1,
+            "recall": 0.015625,
+            "mrr": 0.1,
+            "ndcg": 0.06362078819895173
+          },
+          "hybrid": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 0.16666666666666666,
+            "ndcg": 0.21408371436984164
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.3378862576543199
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.9,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "fewer units on shelf than expected",
+        "modes": {
+          "exact": {
+            "precision": 0.7999999999999999,
+            "recall": 0.125,
+            "mrr": 1,
+            "ndcg": 0.8701249883466594
+          },
+          "hybrid": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.7151857987862357
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.8,
+          "16": 0.9,
+          "2": 0.9,
+          "32": 1,
+          "4": 0.9,
+          "64": 1,
+          "8": 0.9
+        }
+      },
+      {
+        "query": "warehouse quantity differs from system",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "missing stock after order pickup",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "change destination after dispatch",
+        "modes": {
+          "exact": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.791726719367984
+          },
+          "hybrid": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 1,
+            "ndcg": 0.6489315753318465
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 0.9,
+          "2": 0.5,
+          "32": 1,
+          "4": 0.7,
+          "64": 1,
+          "8": 0.8
+        }
+      },
+      {
+        "query": "parcel sent to wrong location",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.3,
+          "16": 1,
+          "2": 0.3,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "delivery blocked by incomplete address",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "box arrived torn",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "goods broken in transit",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "claim for damaged delivery with receipt",
+        "modes": {
+          "exact": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7183424120903082
+          },
+          "hybrid": {
+            "precision": 0.7,
+            "recall": 0.109375,
+            "mrr": 1,
+            "ndcg": 0.7534494445524139
+          },
+          "keyword": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.6987957033953602
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 0.8,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "when will my money come back",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0,
+          "16": 0.4,
+          "2": 0.3,
+          "32": 0.8,
+          "4": 0.4,
+          "64": 1,
+          "8": 0.4
+        }
+      },
+      {
+        "query": "card still missing returned payment",
+        "modes": {
+          "exact": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 1,
+            "ndcg": 0.4977962688668735
+          },
+          "hybrid": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.6969383549984333
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.3,
+          "16": 1,
+          "2": 0.3,
+          "32": 1,
+          "4": 0.7,
+          "64": 1,
+          "8": 0.7
+        }
+      },
+      {
+        "query": "refund pending after order cancellation",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "stop paying for membership",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "cancel before next billing cycle",
+        "modes": {
+          "exact": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "hybrid": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          },
+          "keyword": {
+            "precision": 0,
+            "recall": 0,
+            "mrr": 0,
+            "ndcg": 0
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "turn off automatic renewal without deleting account",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "customer waiting for support reply",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.6,
+            "recall": 0.09375,
+            "mrr": 1,
+            "ndcg": 0.6434035614033738
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "escalate a case to supervisor",
+        "modes": {
+          "exact": {
+            "precision": 0.2,
+            "recall": 0.03125,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.18340980524840014
+          },
+          "hybrid": {
+            "precision": 0.30000000000000004,
+            "recall": 0.046875,
+            "mrr": 0.25,
+            "ndcg": 0.24618570546556087
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.5107164012496701
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0,
+          "16": 0.7,
+          "2": 0,
+          "32": 0.8,
+          "4": 0.2,
+          "64": 1,
+          "8": 0.3
+        }
+      },
+      {
+        "query": "response deadline missed on open ticket",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "how do I send this back",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "exchange for a different item",
+        "modes": {
+          "exact": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "hybrid": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          },
+          "keyword": {
+            "precision": 0.9999999999999999,
+            "recall": 0.15625,
+            "mrr": 1,
+            "ndcg": 1
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.1,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      },
+      {
+        "query": "replacement shipping label for incorrect order",
+        "modes": {
+          "exact": {
+            "precision": 0.5,
+            "recall": 0.078125,
+            "mrr": 0.5,
+            "ndcg": 0.4950940324881554
+          },
+          "hybrid": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 0.5,
+            "ndcg": 0.3787833386759354
+          },
+          "keyword": {
+            "precision": 0.4,
+            "recall": 0.0625,
+            "mrr": 1,
+            "ndcg": 0.45767527470376834
+          }
+        },
+        "recall": {
+          "0": 1,
+          "1": 0.5,
+          "16": 1,
+          "2": 1,
+          "32": 1,
+          "4": 1,
+          "64": 1,
+          "8": 1
+        }
+      }
+    ],
+    "curve": [
+      {
+        "probe": 0,
+        "workers": 1,
+        "median": 0.345727,
+        "p95": 0.709945,
+        "qps": 2587.777270226,
+        "recall": 1,
+        "candidates": 2005.3333333333333
+      },
+      {
+        "probe": 1,
+        "workers": 1,
+        "median": 0.034207,
+        "p95": 0.087597,
+        "qps": 23015.936378197854,
+        "recall": 0.6927083333333334,
+        "candidates": 40.21875
+      },
+      {
+        "probe": 2,
+        "workers": 1,
+        "median": 0.0487035,
+        "p95": 0.11037,
+        "qps": 17166.89078996308,
+        "recall": 0.834375,
+        "candidates": 67.25
+      },
+      {
+        "probe": 4,
+        "workers": 1,
+        "median": 0.0766095,
+        "p95": 0.131087,
+        "qps": 11279.55507794995,
+        "recall": 0.9104166666666668,
+        "candidates": 119.02083333333333
+      },
+      {
+        "probe": 8,
+        "workers": 1,
+        "median": 0.07914299999999999,
+        "p95": 0.145103,
+        "qps": 11979.429821567639,
+        "recall": 0.9354166666666667,
+        "candidates": 215.09375
+      },
+      {
+        "probe": 16,
+        "workers": 1,
+        "median": 0.1222435,
+        "p95": 0.228065,
+        "qps": 7499.613887066283,
+        "recall": 0.9593750000000001,
+        "candidates": 452.5416666666667
+      },
+      {
+        "probe": 32,
+        "workers": 1,
+        "median": 0.2259,
+        "p95": 0.33673,
+        "qps": 4307.342915915015,
+        "recall": 0.984375,
+        "candidates": 1054.3854166666667
+      },
+      {
+        "probe": 64,
+        "workers": 1,
+        "median": 0.33320150000000004,
+        "p95": 0.708043,
+        "qps": 2585.934788219753,
+        "recall": 1,
+        "candidates": 2005.3333333333333
+      }
+    ]
+  },
+  "numeric": {
+    "count": 25000,
+    "queries": 100,
+    "dimensions": 64,
+    "k": 10,
+    "buildMs": 183.039306,
+    "rebuildMs": 165.133436,
+    "payloadBytes": 6816384,
+    "curve": [
+      {
+        "probe": 0,
+        "workers": 1,
+        "median": 3.6611875,
+        "p95": 4.600683,
+        "qps": 281.6350165422833,
+        "recall": 1,
+        "candidates": 25000
+      },
+      {
+        "probe": 1,
+        "workers": 1,
+        "median": 0.115344,
+        "p95": 0.299406,
+        "qps": 7268.498328245385,
+        "recall": 0.46100000000000035,
+        "candidates": 425.73
+      },
+      {
+        "probe": 2,
+        "workers": 1,
+        "median": 0.2002845,
+        "p95": 0.406276,
+        "qps": 4498.216524621235,
+        "recall": 0.5380000000000001,
+        "candidates": 856.76
+      },
+      {
+        "probe": 4,
+        "workers": 1,
+        "median": 0.515574,
+        "p95": 0.993425,
+        "qps": 1757.0263130855026,
+        "recall": 0.6380000000000002,
+        "candidates": 1727.23
+      },
+      {
+        "probe": 8,
+        "workers": 1,
+        "median": 0.8210029999999999,
+        "p95": 1.573205,
+        "qps": 1103.01528531007,
+        "recall": 0.7529999999999998,
+        "candidates": 3454.51
+      },
+      {
+        "probe": 16,
+        "workers": 1,
+        "median": 1.872989,
+        "p95": 2.922746,
+        "qps": 510.6494122111216,
+        "recall": 0.866,
+        "candidates": 6886.27
+      },
+      {
+        "probe": 32,
+        "workers": 1,
+        "median": 4.4927255,
+        "p95": 6.816397,
+        "qps": 214.50414431552252,
+        "recall": 0.9480000000000003,
+        "candidates": 13377.36
+      },
+      {
+        "probe": 64,
+        "workers": 1,
+        "median": 11.2880565,
+        "p95": 15.800571,
+        "qps": 89.74054226982624,
+        "recall": 1,
+        "candidates": 25000
+      },
+      {
+        "probe": 0,
+        "workers": 2,
+        "median": 4.4771025,
+        "p95": 10.153071,
+        "qps": 315.78088045545104,
+        "recall": 1,
+        "candidates": 25000
+      },
+      {
+        "probe": 1,
+        "workers": 2,
+        "median": 0.2829295,
+        "p95": 1.694929,
+        "qps": 3405.1943993133223,
+        "recall": 0.46100000000000035,
+        "candidates": 425.73
+      },
+      {
+        "probe": 2,
+        "workers": 2,
+        "median": 0.3654575,
+        "p95": 4.330407,
+        "qps": 1788.5707609746164,
+        "recall": 0.5380000000000001,
+        "candidates": 856.76
+      },
+      {
+        "probe": 4,
+        "workers": 2,
+        "median": 0.7083459999999999,
+        "p95": 3.468626,
+        "qps": 1436.9989139880709,
+        "recall": 0.6380000000000002,
+        "candidates": 1727.23
+      },
+      {
+        "probe": 8,
+        "workers": 2,
+        "median": 1.935914,
+        "p95": 4.390148,
+        "qps": 848.1041340250821,
+        "recall": 0.7529999999999998,
+        "candidates": 3454.51
+      },
+      {
+        "probe": 16,
+        "workers": 2,
+        "median": 4.4214705,
+        "p95": 10.65494,
+        "qps": 331.9454120284377,
+        "recall": 0.866,
+        "candidates": 6886.27
+      },
+      {
+        "probe": 32,
+        "workers": 2,
+        "median": 7.166767999999999,
+        "p95": 14.156318,
+        "qps": 226.705505460906,
+        "recall": 0.9480000000000003,
+        "candidates": 13377.36
+      },
+      {
+        "probe": 64,
+        "workers": 2,
+        "median": 12.080286000000001,
+        "p95": 26.021799,
+        "qps": 151.63828823834055,
+        "recall": 1,
+        "candidates": 25000
+      }
+    ]
+  },
+  "restartMs": 276.168474,
+  "verified": true
+}
