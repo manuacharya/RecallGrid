@@ -79,7 +79,7 @@ func (s *Store) read(tx *sql.Tx) (*Index, error) {
 	defer rows.Close()
 	var docs []Doc
 	var vectors [][]float32
-	total := 0
+	total, terms := 0, 0
 	for rows.Next() {
 		var id, enc string
 		var body, blob []byte
@@ -93,6 +93,10 @@ func (s *Store) read(tx *sql.Tx) (*Index, error) {
 		var doc Doc
 		if json.Unmarshal(body, &doc) != nil || doc.ID != id || doc.validate() != nil || enc != s.model.Version || len(blob) != 4*len(s.model.Mean) {
 			return nil, fmt.Errorf("invalid stored document %s", id)
+		}
+		terms += len(tokenize(doc.content()))
+		if terms > 500000 {
+			return nil, errors.New("collection exceeds 500,000 searchable tokens")
 		}
 		v := make([]float32, len(blob)/4)
 		for i := range v {

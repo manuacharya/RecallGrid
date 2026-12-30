@@ -242,12 +242,29 @@ func (a *API) documents(w http.ResponseWriter, r *http.Request) {
 }
 func parseImport(b []byte, csvMode bool) ([]Doc, error) {
 	var docs []Doc
-	if !csvMode {
-		err := decode(b, &docs)
-		return docs, err
-	}
 	if !utf8.Valid(b) {
 		return nil, errors.New("expected UTF-8")
+	}
+	if !csvMode {
+		dec := json.NewDecoder(bytes.NewReader(b))
+		dec.DisallowUnknownFields()
+		if t, err := dec.Token(); err != nil || t != json.Delim('[') {
+			return nil, errors.New("expected a JSON array")
+		}
+		for dec.More() {
+			if len(docs) == 500 {
+				return nil, errors.New("at most 500 rows")
+			}
+			var doc Doc
+			if err := dec.Decode(&doc); err != nil {
+				return nil, fmt.Errorf("document %d: %w", len(docs)+1, err)
+			}
+			docs = append(docs, doc)
+		}
+		if t, err := dec.Token(); err != nil || t != json.Delim(']') || dec.Decode(new(any)) != io.EOF {
+			return nil, errors.New("expected one complete JSON array")
+		}
+		return docs, nil
 	}
 	reader := csv.NewReader(bytes.NewReader(b))
 	header, err := reader.Read()

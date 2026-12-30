@@ -253,3 +253,19 @@ func TestService(t *testing.T) {
 		t.Fatal("stale")
 	}
 }
+
+func TestImports(t *testing.T) {
+	for _, b := range []string{`[{}]{}`, `[{},`, `[{"extra":1}]`, `[` + strings.Repeat("{},", 500) + "{}]"} {
+		if _, err := parseImport([]byte(b), false); err == nil {
+			t.Fatal("invalid JSON accepted")
+		}
+	}
+	rows, e := parseImport([]byte(`[{"id":"a","title":"Title","text":"New test","tags":["one","two"],"category":"Test","source":"Local"}]`), false)
+	check(t, e)
+	if len(rows) != 1 || rows[0].validate() != nil || len(rows[0].Tags) != 2 {
+		t.Fatal(rows)
+	}
+	if _, err := parseImport([]byte("id,title,text,category,source,tags\na,b"), true); err == nil {
+		t.Fatal("short CSV accepted")
+	}
+}
